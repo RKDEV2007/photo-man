@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lens Studio | Фотограф</title>
+  <meta
+    name="description"
+    content="Лендинг фотографа: портфолио, услуги, отзывы и форма бронирования съемки."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="#home" class="logo">Lens<span>Studio</span></a>
+
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about">Обо мне</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#services">Услуги</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Фотограф • Индивидуальные и love story съемки</span>
+          <h1>Сохраняю ваши <span>лучшие моменты</span> в кадре</h1>
+          <p>
+            Провожу атмосферные фотосессии: индивидуальные, парные, семейные
+            и контент-съемки для личного бренда. Помогаю с позированием,
+            идеей и образом.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn">Смотреть работы</a>
+            <a href="#contact" class="btn btn-secondary">Забронировать съемку</a>
+          </div>
+
+          <ul class="hero-points">
+            <li>Естественная ретушь</li>
+            <li>Помощь с позированием</li>
+            <li>Готовые фото от 3 дней</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <!-- ВСТАВЬ СЮДА ГЛАВНОЕ ФОТО ФОТОГРАФА ИЛИ СЪЕМКИ -->
+          <!-- Положи картинку в папку images и замени имя файла при необходимости -->
+          <img src="images/hero-photo.jpg" alt="Фотограф на съемке" class="hero-image" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="section-label">Обо мне</span>
+          <h2 class="section-title">Фотографии, в которых вы похожи на себя, а не на манекен</h2>
+          <p class="section-text">
+            Меня зовут Анна. Я фотографирую людей так, чтобы кадры выглядели
+            живо, тепло и дорого. На съемке помогаю расслабиться, подсказываю
+            позы и слежу за деталями, чтобы вам не пришлось нервно думать,
+            куда деть руки. Да, цивилизация дошла и до этого.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <h3>4+ лет</h3>
+            <p>опыта в съемках</p>
+          </article>
+          <article class="stat-card">
+            <h3>150+</h3>
+            <p>проведенных фотосессий</p>
+          </article>
+          <article class="stat-card">
+            <h3>3 дня</h3>
+            <p>средний срок обработки</p>
+          </article>
+          <article class="stat-card">
+            <h3>100%</h3>
+            <p>внимания к атмосфере и деталям</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="container">
+        <span class="section-label">Портфолио</span>
+        <h2 class="section-title">Избранные кадры</h2>
+        <p class="section-text section-text--wide">
+          Ниже галерея. Тут вы можете посмотреть самые избранные изображения.
+        </p>
+
+        <div class="gallery-grid">
+          <!-- ЗАМЕНИ КАРТИНКИ НА СВОИ ФОТО -->
+          <img src="images/portfolio-1.jpg" alt="Фотосессия 1" class="gallery-item" />
+          <img src="images/portfolio-2.jpg" alt="Фотосессия 2" class="gallery-item" />
+          <img src="images/portfolio-3.jpg" alt="Фотосессия 3" class="gallery-item" />
+          <img src="images/portfolio-4.jpg" alt="Фотосессия 4" class="gallery-item" />
+          <img src="images/portfolio-5.jpg" alt="Фотосессия 5" class="gallery-item" />
+          <img src="images/portfolio-6.jpg" alt="Фотосессия 6" class="gallery-item" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <span class="section-label">Услуги</span>
+        <h2 class="section-title">Форматы съемок</h2>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <h3>Индивидуальная съемка</h3>
+            <p>1 час, помощь с образом, подбор локации, 25 фото в обработке.</p>
+            <span class="price">от 120€</span>
+          </article>
+
+          <article class="info-card">
+            <h3>Love Story</h3>
+            <p>Для пары, уютная съемка с историей, 35 фото в обработке.</p>
+            <span class="price">от 180€</span>
+          </article>
+
+          <article class="info-card">
+            <h3>Контент-съемка</h3>
+            <p>Для экспертов и личного бренда, кадры для соцсетей и сайта.</p>
+            <span class="price">от 150€</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="reviews">
+      <div class="container">
+        <span class="section-label">Отзывы</span>
+        <h2 class="section-title">Что говорят клиенты</h2>
+
+        <div class="cards-grid">
+          <article class="review-card">
+            <p>
+              «Я вообще не умею позировать, но на съемке было спокойно и легко.
+              Фотографии получились очень живыми и красивыми.»
+            </p>
+            <h3>Марина</h3>
+          </article>
+
+          <article class="review-card">
+            <p>
+              «Очень понравился подход и внимание к деталям. Съемка прошла без стресса,
+              а результат реально хочется пересматривать.»
+            </p>
+            <h3>Илья и Катя</h3>
+          </article>
+
+          <article class="review-card">
+            <p>
+              «Нужны были фото для личного бренда. Получилось стильно, дорого и без ощущения,
+              что я снимаюсь в школьном альбоме.»
+            </p>
+            <h3>Алина</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking" id="contact">
+      <div class="container booking-grid">
+        <div>
+          <span class="section-label">Бронирование</span>
+          <h2 class="section-title">Запишитесь на съемку</h2>
+          <p class="section-text">
+            Напишите, какой формат съемки вам нужен, желаемую дату и город.
+            После этого можно обсудить идею, образ и локацию.
+          </p>
+
+          <div class="contact-list">
+            <a href="mailto:photo@example.com">photo@example.com</a>
+            <a href="https://t.me/yourusername" target="_blank">Telegram</a>
+            <a href="https://instagram.com/yourusername" target="_blank">Instagram</a>
+          </div>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+          <input type="text" placeholder="Ваше имя" required />
+          <input type="text" placeholder="Дата съемки" required />
+          <input type="text" placeholder="Город" required />
+          <textarea placeholder="Какой формат съемки вам нужен?"></textarea>
+          <button type="submit" class="btn">Оставить заявку</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Lens Studio. Photographer Landing Page.</p>
+      <a href="#home">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
