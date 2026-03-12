@@ -407,4 +407,7 @@ textarea {
     flex-direction: column;
     align-items: flex-start;
   }
+  .gallery-item{
+    height: 220px;
+  }
 }
